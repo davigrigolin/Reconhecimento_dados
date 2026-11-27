@@ -1,0 +1,9 @@
+imagem,esperado,obtido,soma_esperada,soma_obtida,ok,tempo_s
+dados_1.jpeg,6;3,6;3,9,9,True,1.23
+dados_2.jpeg,6;3,6;3,9,9,True,0.86
+dados_3.jpeg,4;1,4;1,5,5,True,0.57
+dados_5.jpeg,2;4,2;4,6,6,True,0.68
+dados_7.jpeg,5;7;8,5;7;8,20,20,True,1.35
+dados_8.jpeg,2;6,2;6,8,8,True,0.52
+dados_11.jpg,6;5,6;5,11,11,True,0.59
+dados_12_print.png,3;2;4,3;2;4,9,9,True,0.76
