@@ -93,15 +93,6 @@ python ler_dados.py caminho/da/imagem.jpg resultado.jpg
 
 O programa imprime os valores reconhecidos e a soma no terminal, além de salvar uma cópia anotada da imagem. Caso o caminho de saída seja omitido, o arquivo será salvo como `resultado.jpg`.
 
-## Testes
-
-### Fotos incluídas no projeto
-
-Avalia as imagens reais acompanhadas de um arquivo de gabarito:
-
-```bash
-python avaliar.py --pasta fotos --gabarito fotos/gabarito.csv
-```
 
 ### Cenas sintéticas
 
@@ -111,15 +102,7 @@ Gera cenas artificiais para avaliar o reconhecimento em diferentes combinações
 python avaliar.py --sintetico 60 --semente 5
 ```
 
-### Testes complementares
 
-```bash
-python teste_sintetico.py
-python teste_cenas.py
-python teste_fotos_usuario.py
-```
-
-Os relatórios e resultados gerados são salvos nas pastas `resultados_fotos/`, `resultados_sinteticos/` e `resultados_fotos_usuario/`.
 
 ## Resultados de validação
 
